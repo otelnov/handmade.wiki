@@ -1,7 +1,7 @@
 ### Vova should provide:
 - header text
 - footer text
-- contacts text
+- contacts text;
 - photos with description
 
 ### otelnov:
